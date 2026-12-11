@@ -1,6 +1,6 @@
 # exp_3_vi_characteristics_of_gunn_oscillator
 
-# Experiment 3 — V–I Characteristics of Gunn Oscillator
+# Experiment 3 — V–I Characteristics of Gunn Oscillator 
 
 ---
 
